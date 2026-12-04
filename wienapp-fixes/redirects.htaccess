@@ -1,0 +1,10 @@
+# 301-Weiterleitungen der Duplikat-URLs (Audit 12/2026)
+# Ganz oben in die .htaccess im WordPress-Root einfügen, VOR "# BEGIN WordPress".
+# Danach in WordPress die "-2"-Seiten auf Entwurf/Papierkorb setzen und die
+# Hauptseiten auf den Slug ohne "-2" bringen (Einstellungen > Permalinks speichern).
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^kontakt-2/?$ /kontakt/ [R=301,L]
+RewriteRule ^dr-svitlana-pokornik-2/?$ /dr-svitlana-pokornik/ [R=301,L]
+RewriteRule ^datenschutz-2/?$ /datenschutz/ [R=301,L]
+</IfModule>

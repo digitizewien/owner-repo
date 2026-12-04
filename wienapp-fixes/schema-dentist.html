@@ -1,0 +1,28 @@
+<!-- Strukturierte Daten: Zahnarztpraxis. In den <head> aller Seiten (z. B. per
+     "WPCode"/"Insert Headers and Footers" oder im Child-Theme header.php).
+     Alle Werte in [ECKIGEN KLAMMERN] vor dem Einsetzen ersetzen.
+     Öffnungszeiten erst eintragen, wenn Impressum/Kontakt/Profil vereinheitlicht sind. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "@id": "https://wienapp.at/#praxis",
+  "name": "[PRAXISNAME – z. B. Ordination Dr. Svitlana Pokornik]",
+  "url": "https://wienapp.at/",
+  "image": "https://wienapp.at/[PFAD]/ordination-svitla2.jpg",
+  "telephone": "[+43 1 …]",
+  "email": "[E-MAIL]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rögergasse 32",
+    "postalCode": "1090",
+    "addressLocality": "Wien",
+    "addressCountry": "AT"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Thursday"], "opens": "09:00", "closes": "18:00" }
+  ],
+  "medicalSpecialty": "Orthodontic",
+  "availableLanguage": ["de", "ru", "uk", "en"]
+}
+</script>
