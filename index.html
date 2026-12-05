@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nizam Akcay | Online-Marketing & KI-Automatisierung für Gemeinden & Unternehmen</title>
-<meta name="description" content="Nizam Akcay – Online-Marketing Experte für Städte, Gemeinden und Unternehmen. Web, App, Social Media & KI-Automatisierung mit CITYAPP.WIEN und digitize.wien.">
+<title>Nizam Akcay | Online-Marketing & KI-Automatisierung Wien</title>
+<meta name="description" content="Online-Marketing, Webdesign, SEO &amp; KI-Agenten für Gemeinden &amp; Unternehmen in Wien. Voicebots, CITYAPP.WIEN, bis 50 % Förderung. Erstgespräch gratis.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Nizam Akcay">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="Nizam Akcay | Online-Marketing &amp; KI-Automatisierung Wien">
+<meta property="og:description" content="Webdesign, Social Media, SEO, KI-Agenten &amp; Voicebots für Gemeinden und Unternehmen in Wien und ganz Österreich. Bis 50 % Förderung möglich.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="AT-9">
+<meta name="geo.placename" content="Wien">
 <meta name="theme-color" content="#0a1f4d">
 <style>
 :root{
@@ -233,6 +243,18 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
 .footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 /* Reveal */
+.faq{display:grid;gap:12px;margin-top:32px;max-width:900px}
+.faq-item{background:#fff;border:2px solid var(--line);border-radius:16px;padding:0 22px;transition:border-color .2s}
+.faq-item[open]{border-color:var(--blue)}
+.faq-item summary{cursor:pointer;list-style:none;padding:18px 32px 18px 0;position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:900;color:var(--red)}
+.faq-item[open] summary::after{content:"–"}
+.faq-item summary h3{display:inline;font-size:1.05rem;color:var(--navy)}
+.faq-item p{color:var(--muted);padding-bottom:18px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:22px;font-size:.95rem}
+.facts dt{font-weight:800;color:var(--navy)}
+.facts dd{color:var(--muted)}
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
@@ -253,12 +275,312 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
 }
 @media(max-width:560px){.pricing{grid-template-columns:1fr}.trust{grid-template-columns:1fr}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://n-akcay.chayns.site/#person",
+   "name": "Nizam Akcay",
+   "jobTitle": "Experte für Online-Marketing, Web, App, Social Media und KI-Automatisierung",
+   "url": "https://n-akcay.chayns.site/",
+   "email": "mailto:nizam.akcay@gmail.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Wien",
+    "addressCountry": "AT"
+   },
+   "knowsLanguage": "de",
+   "knowsAbout": [
+    "Online-Marketing",
+    "Webdesign",
+    "Suchmaschinenoptimierung (SEO)",
+    "Generative Engine Optimization (GEO)",
+    "Social-Media-Marketing",
+    "Gemeinde-Apps",
+    "Standortmarketing",
+    "KI-Agenten",
+    "Voicebots",
+    "Prozess-Automatisierung",
+    "Digitalisierungsförderung Wien"
+   ],
+   "affiliation": [
+    {
+     "@id": "https://cityapp.wien/#org"
+    },
+    {
+     "@id": "https://www.digitize.wien/#org"
+    }
+   ],
+   "sameAs": [
+    "https://n-akcay.chayns.site/"
+   ]
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://n-akcay.chayns.site/#service",
+   "name": "Nizam Akcay – Online-Marketing & KI-Automatisierung",
+   "description": "Online-Marketing, Webdesign, App-Lösungen, Social Media, SEO und KI-Automatisierung (KI-Agenten, Voicebots, Prozess-Automatisierung) für Städte, Gemeinden und Unternehmen in Wien und ganz Österreich.",
+   "url": "https://n-akcay.chayns.site/",
+   "email": "nizam.akcay@gmail.com",
+   "founder": {
+    "@id": "https://n-akcay.chayns.site/#person"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Wien",
+    "addressCountry": "AT"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Wien"
+    },
+    {
+     "@type": "Country",
+     "name": "Österreich"
+    },
+    {
+     "@type": "Country",
+     "name": "Deutschland"
+    },
+    {
+     "@type": "Country",
+     "name": "Schweiz"
+    }
+   ],
+   "knowsLanguage": "de",
+   "priceRange": "€€",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Leistungen",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Webdesign & Relaunch"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "App-Lösungen mit CITYAPP.WIEN"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Social-Media-Betreuung"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Google-Optimierung & SEO"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Branding & Content"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Marketing-Beratung"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "KI-Agent – Einrichtung"
+      },
+      "price": "3000",
+      "priceCurrency": "EUR",
+      "offeredBy": {
+       "@id": "https://www.digitize.wien/#org"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Voicebot / KI-Telefonassistent"
+      },
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "price": "99",
+       "priceCurrency": "EUR",
+       "unitText": "Monat"
+      },
+      "offeredBy": {
+       "@id": "https://www.digitize.wien/#org"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "KI-Sichtbarkeit Check (GEO/AEO)"
+      },
+      "price": "499",
+      "priceCurrency": "EUR",
+      "offeredBy": {
+       "@id": "https://www.digitize.wien/#org"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "KI-Sichtbarkeit Optimierung"
+      },
+      "price": "990",
+      "priceCurrency": "EUR",
+      "offeredBy": {
+       "@id": "https://www.digitize.wien/#org"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "KI-Marketing (laufend)"
+      },
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "price": "350",
+       "priceCurrency": "EUR",
+       "unitText": "Monat"
+      },
+      "offeredBy": {
+       "@id": "https://www.digitize.wien/#org"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://cityapp.wien/#org",
+   "name": "CITYAPP.WIEN",
+   "url": "https://cityapp.wien/"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.digitize.wien/#org",
+   "name": "digitize.wien – Digitize! GmbH",
+   "url": "https://www.digitize.wien/",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Görgengasse 26/3/4",
+    "postalCode": "1190",
+    "addressLocality": "Wien",
+    "addressCountry": "AT"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://n-akcay.chayns.site/#webpage",
+   "url": "https://n-akcay.chayns.site/",
+   "inLanguage": "de-AT",
+   "name": "Nizam Akcay | Online-Marketing & KI-Automatisierung für Gemeinden & Unternehmen in Wien",
+   "about": {
+    "@id": "https://n-akcay.chayns.site/#service"
+   },
+   "author": {
+    "@id": "https://n-akcay.chayns.site/#person"
+   },
+   "dateModified": "2026-12-05"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://n-akcay.chayns.site/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Was kostet ein KI-Agent für mein Unternehmen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Die Einrichtung kostet einmalig 3.000 € (50 % bei Auftrag, 50 % nach Abschluss). Eine Erfolgsprämie von 2.000 € fällt nur an, wenn das vereinbarte Ziel innerhalb von sechs Monaten erreicht wird. Dazu kommt das KI-Abo direkt beim Anbieter ab ca. 20 € pro Monat. Weitere Automatisierungen kosten 149 € pro Stunde (125 € für Kunden mit Website-Betreuung). Alle Preise exkl. USt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was kostet ein Voicebot bzw. KI-Telefonassistent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Der Voicebot kostet 99 € pro Monat inklusive 1.000 Minuten, jede weitere Minute 0,12 €. Die einmalige Einrichtung kostet 299 €, alternativ richten Sie ihn in ca. 15 Minuten selbst ein. Ihre Telefonnummer bleibt per Rufumleitung erhalten."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welche Förderung gibt es für Digitalisierung und KI in Wien?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Die Wirtschaftsagentur Wien übernimmt bis zu 50 % der Projektkosten, maximal 50.000 €, ab 10.000 € Projektkosten. Der Antrag muss vor Projektstart gestellt werden, die Einreichfrist endet am 31.12.2026. Im kostenlosen Erstgespräch prüfe ich, ob Ihr Projekt passt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was ist CITYAPP.WIEN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "CITYAPP.WIEN ist eine App für Städte, Gemeinden und deren Gewerbetreibende in ganz Österreich – mit Bürgerservice, News, Veranstaltungen, Müllkalender, Push-Nachrichten sowie Angeboten, Gutscheinen und Jobs lokaler Betriebe. Nizam Akcay ist Partner von CITYAPP.WIEN."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was bedeutet KI-Sichtbarkeit (GEO / AEO)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "KI-Sichtbarkeit sorgt dafür, dass ChatGPT, Gemini, Perplexity, Copilot und die Google KI-Übersichten Ihr Unternehmen kennen, richtig beschreiben und empfehlen. Der Check kostet 499 €, die Optimierung 990 € und die laufende KI-Marketing-Betreuung 350 € pro Monat (jeweils zzgl. USt.). Eine Rang-Garantie gibt es nicht, aber eine monatliche Messung mit denselben Fragen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ist der Voicebot konform mit dem EU AI Act?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Der Voicebot meldet sich als „digitaler Assistent“ und erfüllt damit die Transparenzpflicht nach Art. 50 der KI-Verordnung. Eine Schulung Ihres Teams ist inklusive."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Für wen sind die Leistungen gedacht?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Für Städte, Gemeinden, Handwerksbetriebe, Händler, Tourismusbetriebe und Dienstleister in Wien und ganz Österreich. KI-Projekte mit digitize.wien gibt es auch in Deutschland und der Schweiz – online und vor Ort."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie läuft die Zusammenarbeit ab?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sie starten mit einem kostenlosen 30-minütigen Erstgespräch online. Danach erhalten Sie einen klaren Fahrplan mit Festpreisen. Eine neue Webseite ist in rund 14 Tagen online, ein KI-Agent kann an einem Tag eingerichtet werden."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
-<nav>
+<nav aria-label="Hauptnavigation">
   <div class="container nav-inner">
-    <a href="#" class="logo"><b>NA</b>NIZAM <span>AKCAY</span></a>
+    <a href="#" class="logo" aria-label="Nizam Akcay – zur Startseite"><b>NA</b>NIZAM <span>AKCAY</span></a>
     <div class="links" id="navLinks">
       <a href="#gemeinden">Gemeinden</a>
       <a href="#unternehmen">Unternehmen</a>
@@ -266,24 +588,26 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
       <a href="#ki">KI-Automatisierung</a>
       <a href="#partner">Partner</a>
       <a href="#ueber">Über mich</a>
+      <a href="#faq">FAQ</a>
     </div>
     <a class="btn nav-cta" href="#kontakt">Kontakt</a>
     <button class="burger" aria-label="Menü öffnen" id="burger">☰</button>
   </div>
 </nav>
 
+<main>
 <header class="hero">
   <div class="container hero-grid">
     <div>
       <div class="me">
-        <img src="nizam-akcay.jpg" alt="Nizam Akcay" onerror="this.outerHTML='<div class=&quot;ph&quot;>NA</div>'">
+        <img src="nizam-akcay.jpg" alt="Nizam Akcay, Online-Marketing- und KI-Experte aus Wien" width="66" height="66" onerror="this.outerHTML='<div class=&quot;ph&quot;>NA</div>'">
         <div><strong style="font-size:1.05rem">Nizam Akcay</strong><small>Wien • Marketing • App • KI</small></div>
       </div>
       <div class="badges">
         <span class="badge"><i></i> ONE CITY ONE APP • CITYAPP.WIEN Partner</span>
         <span class="badge red"><i></i> NEU: KI-Automatisierung mit digitize.wien</span>
       </div>
-      <h1>Online-Marketing &amp; <span class="r">KI-Automatisierung</span> für <span class="b">Gemeinden &amp; Unternehmen.</span></h1>
+      <h1>Online-Marketing &amp; <span class="r">KI-Automatisierung</span> für <span class="b">Gemeinden &amp; Unternehmen in Wien &amp; Österreich.</span></h1>
       <p class="sub">Ich bin <strong>Nizam Akcay</strong> – Experte für Marketing-, Web-, App- &amp; Social-Media-Lösungen plus <strong>KI-Agenten, Voicebots &amp; Prozess-Automatisierung</strong> mit <strong>digitize.wien</strong>. Für Städte, Gemeinden und Gewerbetreibende in ganz Österreich.</p>
       <div class="hero-cta">
         <a class="btn" href="#kontakt">Kostenloses Erstgespräch →</a>
@@ -293,14 +617,14 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
         <span>★ Google Partner Know-how</span>
         <span>✓ Flughafen Wien Referenz</span>
         <span>✓ KI-Agenten &amp; Voicebots</span>
-        <span>✓ Förderung bis 50% möglich</span>
+        <span>✓ Förderung bis 50 % möglich</span>
       </div>
     </div>
     <div class="visual">
       <div class="float f1"><b>bis 50 %</b>Förderung Wien</div>
       <div class="float f2"><b>24/7</b>Voicebot &amp; KI</div>
       <div class="frame">
-        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop" alt="Österreich – Gemeinden und Tourismus">
+        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop" alt="Alpenlandschaft in Österreich – Standortmarketing für Gemeinden und Tourismus" width="1200" height="800" fetchpriority="high">
       </div>
       <div class="overlay"><strong>CITYAPP.WIEN ÖSTERREICH</strong><br>Tirol • Salzburg • Kärnten • Steiermark • Ober- &amp; Niederösterreich • Wien – Eine App für alle.</div>
     </div>
@@ -316,8 +640,8 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
   <div class="container">
     <div class="rv">
       <div class="eyebrow">Für die Gemeinden</div>
-      <h2>CITYAPP.WIEN – Ihre Stadt in <em>einer App</em></h2>
-      <p class="lead">CITYAPP.WIEN ist der Online-Marketing Experte für Städte und Gemeinden und deren Gewerbetreibende. Wir bieten professionelle Marketing-, Web-, App- &amp; Social-Media-Lösungen – alles aus einer Hand.</p>
+      <h2>CITYAPP.WIEN – die Gemeinde-App: Ihre Stadt in <em>einer App</em></h2>
+      <p class="lead">CITYAPP.WIEN ist der Online-Marketing-Experte für Städte und Gemeinden und deren Gewerbetreibende. Wir bieten professionelle Marketing-, Web-, App- &amp; Social-Media-Lösungen – alles aus einer Hand.</p>
     </div>
     <div class="grid3">
       <div class="card feature rv"><div class="icon">🏛️</div><h3>Gemeinde-App</h3><p>Bürgerservice, News, Veranstaltungen, Müllkalender &amp; Push-Nachrichten – direkt aufs Handy Ihrer Bürger.</p></div>
@@ -334,7 +658,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
         <div class="eyebrow" style="color:#ffc2cc">Für die Unternehmen</div>
         <h2>Innovativ. Digital. Persönlich.</h2>
         <div class="quote">„Wer nicht mit der Zeit geht, geht mit der Zeit!“</div>
-        <p>Als junges Unternehmen sind wir stets bemüht, mit all unseren Produkten &amp; Angeboten innovativ zu sein. Ich helfe KMUs, sich gegen große Plattformen zu behaupten – mit Webseiten, die verkaufen, und Werbung, die sich rechnet.</p>
+        <p>Als junges Unternehmen sind wir stets bemüht, mit all unseren Produkten &amp; Angeboten innovativ zu sein. Ich helfe KMU in Wien und ganz Österreich, sich gegen große Plattformen zu behaupten – mit Webseiten, die verkaufen, und Werbung, die sich rechnet.</p>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
           <a class="btn" href="#kontakt">Projekt anfragen</a>
           <a class="btn btn-glass" href="#ueber">Über Nizam</a>
@@ -358,7 +682,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
   <div class="container">
     <div class="rv">
       <div class="eyebrow">Leistungen</div>
-      <h2>Alles für Ihren <em>digitalen Auftritt</em></h2>
+      <h2>Webdesign, Social Media &amp; SEO – alles für Ihren <em>digitalen Auftritt</em></h2>
       <p class="lead">Von der Idee bis zur laufenden Betreuung – ein Ansprechpartner, keine Agentur-Bürokratie.</p>
     </div>
     <div class="grid3">
@@ -376,16 +700,16 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
   <div class="container">
     <div class="rv">
       <div class="eyebrow">NEU • Powered by digitize.wien</div>
-      <h2>KI-Automatisierung, die <span style="color:var(--red-l)">Zeit &amp; Kosten</span> spart</h2>
+      <h2>KI-Agenten, Voicebots &amp; Automatisierung, die <span style="color:var(--red-l)">Zeit &amp; Kosten</span> spart</h2>
       <p class="lead">Gemeinsam mit <a href="https://www.digitize.wien/" target="_blank" rel="noopener">digitize.wien – Digitalisierungsberatung Wien</a> bringe ich KI-Agenten, Voicebots und Automatisierung in Ihre Gemeinde oder Firma. Herstellerneutral, mit Festpreisen, 30 Min. Erstgespräch kostenlos – in ganz Österreich, Deutschland &amp; Schweiz, online und vor Ort.</p>
     </div>
     <div class="grid3">
-      <div class="card feature rv"><div class="icon">🤖</div><h3>KI-Agenten für KMU</h3><p>Anfragen beantworten, Termine buchen, Angebote erstellen, Daten pflegen – Ihr digitaler Mitarbeiter, 24/7. Von Idee bis Live-Betrieb.</p></div>
+      <div class="card feature rv"><div class="icon">🤖</div><h3>KI-Agenten für KMU</h3><p>Anfragen beantworten, Termine buchen, Angebote erstellen, Daten pflegen – Ihr digitaler Mitarbeiter, 24/7. Von der Idee bis zum Live-Betrieb.</p></div>
       <div class="card feature rv"><div class="icon">🎙️</div><h3>Voicebots ohne Warteschleife</h3><p>Notfälle &amp; Anrufe rund um die Uhr ohne Tastenmenü annehmen und als strukturiertes Formular erfassen. Statt 5–12 Min. Abtippen pro Fall: automatisch.</p></div>
       <div class="card feature rv"><div class="icon">⚙️</div><h3>Prozess-Automatisierung</h3><p>E-Mails, Excel, CRM, Webshop &amp; Bürgerservice verbinden: automatische Abläufe statt Copy-Paste – für Hersteller, Händler &amp; Dienstleister.</p></div>
       <div class="card feature rv"><div class="icon">🗂️</div><h3>PIM- &amp; Software-Auswahl</h3><p>Herstellerneutrale Beratung: Welches PIM, CRM oder Tool passt wirklich? Keine Provisionen – nur was zu Ihren Anforderungen passt.</p></div>
       <div class="card feature rv"><div class="icon">🧭</div><h3>KI-Beratung &amp; Leitfaden</h3><p>Analyse, Strategie &amp; Umsetzung: Wo lohnt sich KI zuerst? Inkl. Checkliste für KMU in Österreich und klarer Roadmap.</p></div>
-      <div class="card feature hl rv"><div class="icon">💶</div><h3>Förderung bis 50%</h3><p>Wirtschaftsagentur Wien übernimmt bis zu 50% (max. 50.000 € ab 10.000 € Projektkosten, Antrag vor Start, Frist 31.12.2026). Ich prüfe mit Ihnen, ob Ihr Projekt passt.</p></div>
+      <div class="card feature hl rv"><div class="icon">💶</div><h3>Förderung bis 50 %</h3><p>Die Wirtschaftsagentur Wien übernimmt bis zu 50 % (max. 50.000 € ab 10.000 € Projektkosten, Antrag vor Start, Frist <time datetime="2026-12-31">31.12.2026</time>). Ich prüfe mit Ihnen, ob Ihr Projekt passt.</p></div>
     </div>
 
     <div class="glass two rv" style="margin-top:40px">
@@ -396,7 +720,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
         <ul class="check" style="color:#e2e8f0">
           <li>Belege erfassen, Posteingang vorsortieren, Daten übertragen</li>
           <li>Bedient Buchhaltung / Branchensoftware – per Schnittstelle oder Bildschirmbedienung</li>
-          <li>Kurze Einweisung inkl. – zählt als KI-Kompetenz nach Art. 4 EU AI Act</li>
+          <li>Kurze Einweisung inklusive – zählt als KI-Kompetenz nach Art. 4 EU AI Act</li>
         </ul>
         <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap">
           <a class="btn" href="https://www.digitize.wien/ki-agenten/" target="_blank" rel="noopener">KI-Agenten im Detail</a>
@@ -405,12 +729,12 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
       </div>
       <div class="white-box">
         <span class="tag blue">PRAXIS-BEISPIEL</span>
-        <h4 style="margin-top:10px">438 Anrufe, 93% nachts</h4>
+        <h4 style="margin-top:10px">438 Anrufe, 93 % nachts</h4>
         <div class="stat-row">
           <div class="stat"><b>438</b><small>Anrufe</small></div>
-          <div class="stat"><b>93 %</b><small>außerhalb Bürozeit</small></div>
+          <div class="stat"><b>93 %</b><small>außerhalb der Bürozeit</small></div>
         </div>
-        <p style="color:#45557a;font-size:.95rem">Mai–Nov 2026: Assistent beantwortet Fragen auf Basis von Website + Reiseinfos, nimmt Rückrufwünsche auf und mailt dem Team nach jedem Gespräch eine Zusammenfassung. <strong>Kein Anruf geht verloren.</strong></p>
+        <p style="color:#45557a;font-size:.95rem">Mai–Nov. 2026: Der Assistent beantwortet Fragen auf Basis von Website + Reiseinfos, nimmt Rückrufwünsche auf und mailt dem Team nach jedem Gespräch eine Zusammenfassung. <strong>Kein Anruf geht verloren.</strong></p>
         <p class="tip">💡 Tipp: Zusammen mit dem <a class="ul" href="https://www.digitize.wien/voicebot/" target="_blank" rel="noopener">KI-Telefonassistenten</a> wird jeder Anruf zur Aufgabe, die der Agent direkt abarbeitet.</p>
         <p style="margin-top:12px"><a class="ul" href="https://www.digitize.wien/ratgeber/was-kostet-ein-ki-agent/" target="_blank" rel="noopener" style="color:var(--blue);font-size:.92rem">Was kostet ein KI-Agent im Detail? →</a></p>
       </div>
@@ -420,15 +744,15 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
     <div class="ki-examples">
       <div class="example rv"><span class="tag">GEMEINDEN</span><h4>Bürgerservice-Bot + Voicebot</h4><p>Anliegen wie Reisepass, Müll, Bauamt werden per Chat &amp; Telefon 24/7 entgegengenommen, kategorisiert und ans richtige Amt weitergeleitet. Inkl. Push via CITYAPP.WIEN.</p><p class="save">Ersparnis: ca. 8–12 Std./Woche im Bürgerservice</p></div>
       <div class="example rv"><span class="tag blue">HANDWERK &amp; KMU</span><h4>Angebots-Autopilot</h4><p>Anfrage vom Webformular → KI erstellt Vor-Angebot, prüft Termine, schickt WhatsApp/E-Mail, legt alles im CRM an. Sie bestätigen nur noch mit 1 Klick.</p><p class="save">Ersparnis: Angebot in 5 Min. statt 2 Tagen</p></div>
-      <div class="example rv"><span class="tag white">HANDEL &amp; TOURISMUS</span><h4>Voicebot + PIM-Anbindung</h4><p>Anrufer ohne Warteschleife: Öffnungszeiten, Verfügbarkeit, Bestellstatus automatisch. Produktdaten aus PIM immer aktuell – für Shop, App &amp; Google.</p><p class="save">Ersparnis: 5–12 Min. Abtippen pro Anruf entfällt</p></div>
+      <div class="example rv"><span class="tag white">HANDEL &amp; TOURISMUS</span><h4>Voicebot + PIM-Anbindung</h4><p>Anrufer erhalten ohne Warteschleife automatisch Auskunft zu Öffnungszeiten, Verfügbarkeit und Bestellstatus. Produktdaten aus PIM immer aktuell – für Shop, App &amp; Google.</p><p class="save">Ersparnis: 5–12 Min. Abtippen pro Anruf entfällt</p></div>
     </div>
 
     <h3 class="sub-h rv">Preise für KI-Agenten – mit digitize.wien</h3>
     <p style="color:#c7d4f2">Transparent, fair, erfolgsabhängig. Erstgespräch (30 Min. online) kostenlos.</p>
     <div class="pricing">
-      <div class="price rv"><div class="lbl">01 · EINRICHTUNG</div><div class="amount">3.000 €</div><p class="note">einmalig<br>50% bei Auftrag,<br>50% nach Abschluss</p><ul><li>KI-Agent nach Ihren Zielen eingerichtet</li><li>Anbindung an Website, Telefon &amp; E-Mail</li><li>Test + Feinschliff bis Live-Betrieb</li></ul><a class="btn btn-full" href="#kontakt">Anfragen</a></div>
+      <div class="price rv"><div class="lbl">01 · EINRICHTUNG</div><div class="amount">3.000 €</div><p class="note">einmalig<br>50 % bei Auftrag,<br>50 % nach Abschluss</p><ul><li>KI-Agent nach Ihren Zielen eingerichtet</li><li>Anbindung an Website, Telefon &amp; E-Mail</li><li>Test + Feinschliff bis Live-Betrieb</li></ul><a class="btn btn-full" href="#kontakt">Anfragen</a></div>
       <div class="price pop rv"><div class="ribbon">NUR BEI ERFOLG</div><div class="lbl">02 · ERFOLGSPRÄMIE</div><div class="amount">2.000 €</div><p class="note">nur wenn das vereinbarte Ziel innerhalb von sechs Monaten erreicht ist</p><ul><li>Gemeinsam definiertes Ziel</li><li>Kein Erfolg = keine Prämie</li><li>Fair &amp; messbar</li></ul><a class="btn btn-full" href="#kontakt">Ziel besprechen</a></div>
-      <div class="price rv"><div class="lbl">03 · KI-ABO</div><div class="amount">ab ca. 20 €</div><p class="note">pro Monat,<br>direkt beim Anbieter</p><ul><li>Je nach Nutzung &amp; Anbieter</li><li>Keine versteckten Kosten</li><li>Jederzeit kündbar* beim Anbieter</li></ul><a class="btn btn-blue btn-full" href="#kontakt">Beraten lassen</a></div>
+      <div class="price rv"><div class="lbl">03 · KI-ABO</div><div class="amount">ab ca. 20 €</div><p class="note">pro Monat,<br>direkt beim Anbieter</p><ul><li>Je nach Nutzung &amp; Anbieter</li><li>Keine versteckten Kosten</li><li>Beim Anbieter jederzeit kündbar*</li></ul><a class="btn btn-blue btn-full" href="#kontakt">Beraten lassen</a></div>
       <div class="price rv"><div class="lbl">04 · AUSBAU</div><div class="amount">149 €<small>/Std.</small></div><p class="note">125 €/Std. für Kunden mit Website-Betreuung</p><ul><li>Weitere Automatisierungen</li><li>Voicebot, PIM, CRM-Anbindung</li><li>Laufende Optimierung</li></ul><a class="btn btn-blue btn-full" href="#kontakt">Ausbau planen</a></div>
     </div>
     <p class="fine">* Laufzeit nach Anbieter-Tarif. Alle Preise exkl. USt., sofern nicht anders angegeben. Quelle: digitize.wien Preislogik.</p>
@@ -442,23 +766,23 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
           <li><strong>99 € / Monat inkl. 1.000 Minuten</strong>, jede weitere Minute 0,12 €</li>
           <li><strong>299 € einmalige Einrichtung</strong> durch uns – oder selbst in ca. 15 Min.</li>
           <li><strong>Notfälle 24/7 ohne Tastenmenü</strong> – als strukturiertes Formular (statt 5–12 Min. Abtippen)</li>
-          <li><strong>AI-Act konform:</strong> meldet sich als „digitaler Assistent“, inkl. Team-Schulung</li>
+          <li><strong>AI-Act-konform:</strong> meldet sich als „digitaler Assistent“, inkl. Team-Schulung</li>
         </ul>
         <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap">
           <a class="btn" href="tel:+4921514473188">📞 Demo anrufen: +49 2151 4473188</a>
           <a class="btn btn-ghost" href="https://www.digitize.wien/voicebot/" target="_blank" rel="noopener">Alle Details bei digitize.wien</a>
         </div>
-        <small style="display:block;color:#6b7a9c;margin-top:12px">Demo-Nummer: deutsche Festnetznummer – aus Österreich gilt Ihr Auslandstarif. Demo läuft über Server von SprachBot, Audio erst beim Abspielen.</small>
+        <small style="display:block;color:#6b7a9c;margin-top:12px">Demo-Nummer: deutsche Festnetznummer – aus Österreich gilt Ihr Auslandstarif. Die Demo läuft über Server von SprachBot; Audio wird erst beim Abspielen geladen.</small>
       </div>
       <div class="steps">
         <h4 style="font-size:1.15rem">So läuft's:</h4>
         <ol>
           <li><strong>Anruf kommt rein</strong> – Voicebot meldet sich als digitaler Assistent</li>
-          <li><strong>KI versteht + Ihre Regeln</strong> – Notfall? Termin? Angebot?</li>
-          <li><strong>Software erledigt Rest</strong> – Outlook/Google, Reservierung, ERP/Ticket</li>
-          <li><strong>Sie sehen alles</strong> – als Vorgang + bei Bedarf Weiterleitung an Mensch</li>
+          <li><strong>KI versteht – nach Ihren Regeln</strong>: Notfall? Termin? Angebot?</li>
+          <li><strong>Software erledigt den Rest</strong> – Outlook/Google, Reservierung, ERP/Ticket</li>
+          <li><strong>Sie sehen alles</strong> – als Vorgang, bei Bedarf mit Weiterleitung an einen Menschen</li>
         </ol>
-        <div class="say">„Guten Tag, hier spricht der digitale Assistent der Firma … Wie kann ich helfen?“<span>Pflicht nach Art. 50 KI-Verordnung seit 2.8.2026 – automatisch erfüllt.</span></div>
+        <div class="say">„Guten Tag, hier spricht der digitale Assistent der Firma … Wie kann ich helfen?“<span>Pflicht nach Art. 50 der KI-Verordnung seit 2.8.2026 – automatisch erfüllt.</span></div>
         <a class="btn btn-full" href="#kontakt" style="margin-top:18px">Voicebot für mich prüfen</a>
       </div>
     </div>
@@ -466,19 +790,19 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
     <div class="light-panel rv" style="background:linear-gradient(135deg,#fff 0%,var(--sky) 100%)">
       <div class="kicker dark">KI-SICHTBARKEIT • AEO / GEO FÜR KMU IN WIEN</div>
       <h3>Werden Sie von ChatGPT &amp; Google empfohlen?</h3>
-      <p style="max-width:840px">KI-Sichtbarkeit sorgt dafür, dass <strong>ChatGPT, Gemini, Perplexity, Copilot und Google KI-Übersichten</strong> Ihr Unternehmen kennen, richtig beschreiben und empfehlen. Inkl. Check mit denselben Fragen jeden Monat – so wie digitize.wien es auch für sich selbst macht (inkl. Verzeichnis-Korrektur, strukturierte Daten mit Firmenbuchnummer, UID, Logo, Herold/Apple/Bing-Einträge).</p>
+      <p style="max-width:840px">KI-Sichtbarkeit sorgt dafür, dass <strong>ChatGPT, Gemini, Perplexity, Copilot und Google KI-Übersichten</strong> Ihr Unternehmen kennen, richtig beschreiben und empfehlen. Inklusive monatlichem Check mit denselben Fragen – so wie digitize.wien es auch für sich selbst macht (inkl. Verzeichnis-Korrektur, strukturierte Daten mit Firmenbuchnummer, UID, Logo, Herold/Apple/Bing-Einträge).</p>
       <div class="pricing">
         <div class="price"><div class="lbl">CHECK</div><div class="amount">499 €</div><p class="note">einmalig, zzgl. USt.<br>Wird angerechnet bei Beauftragung binnen 30 Tagen</p><ul><li>Google, Verzeichnisse + KI-Assistenten-Test</li><li>ChatGPT, Gemini, Perplexity, Copilot, Google KI</li><li>Befund + Maßnahmenplan</li></ul><a class="btn btn-full" href="#kontakt">Check anfragen</a></div>
-        <div class="price pop"><div class="ribbon">BELIEBT</div><div class="lbl">OPTIMIERUNG</div><div class="amount">990 €</div><p class="note">einmalig, bis 15 Seiten, Check inkl., zzgl. USt.</p><ul><li>Leistungsseiten + FAQ, Titel &amp; Beschreibungen</li><li>Strukturierte Daten, Google-Profil komplett</li><li>Anmeldung Google + Bing, KI-Probe vorher/nach 3 Mon.</li></ul><a class="btn btn-full" href="#kontakt">Optimieren lassen</a></div>
+        <div class="price pop"><div class="ribbon">BELIEBT</div><div class="lbl">OPTIMIERUNG</div><div class="amount">990 €</div><p class="note">einmalig, bis 15 Seiten, Check inkl., zzgl. USt.</p><ul><li>Leistungsseiten + FAQ, Titel &amp; Beschreibungen</li><li>Strukturierte Daten, Google-Profil komplett</li><li>Anmeldung Google + Bing, KI-Probe vorher und nach 3 Monaten</li></ul><a class="btn btn-full" href="#kontakt">Optimieren lassen</a></div>
         <div class="price"><div class="lbl">KI-MARKETING</div><div class="amount">350 €<small>/Mon.</small></div><p class="note">pro Monat, Check inkl., zzgl. USt.<br>Mind. 3 Monate, dann monatl. kündbar</p><ul><li>2 Inhalte / Monat + Kundenfragen-Recherche</li><li>Google-Profil + Verzeichnisse gepflegt</li><li>KI-Probe monatl., Bericht quartalsweise</li></ul><a class="btn btn-blue btn-full" href="#kontakt">Monatlich starten</a></div>
-        <div class="price dark"><div class="lbl">WICHTIG ZU WISSEN</div><div style="font-weight:900;margin:8px 0;font-size:1.1rem">Keine Rang-Garantie – aber messbare Arbeit</div><p style="font-size:.92rem">Über Nennungen entscheiden Google &amp; KI-Anbieter. Wir liefern die Arbeit + monatliche Messung mit denselben Fragen.</p><ul><li>Kein Website-Neubau nötig (WordPress, Wix u.a.)</li><li>Wirkt oft in Wochen, Erwähnungen in Monaten</li><li>SEO + AEO kombiniert</li></ul><a class="btn btn-full" href="https://www.digitize.wien/ki-sichtbarkeit-wien/" target="_blank" rel="noopener">Original ansehen</a></div>
+        <div class="price dark"><div class="lbl">WICHTIG ZU WISSEN</div><div style="font-weight:900;margin:8px 0;font-size:1.1rem">Keine Rang-Garantie – aber messbare Arbeit</div><p style="font-size:.92rem">Über Nennungen entscheiden Google &amp; KI-Anbieter. Wir liefern die Arbeit + monatliche Messung mit denselben Fragen.</p><ul><li>Kein Website-Neubau nötig (WordPress, Wix u.a.)</li><li>Wirkung oft nach Wochen, Erwähnungen nach Monaten</li><li>SEO + AEO kombiniert</li></ul><a class="btn btn-full" href="https://www.digitize.wien/ki-sichtbarkeit-wien/" target="_blank" rel="noopener">KI-Sichtbarkeit bei digitize.wien</a></div>
       </div>
     </div>
 
     <div class="calc rv">
       <div>
         <h3>💶 Förder-Rechner Wien</h3>
-        <p style="color:var(--muted)">Wirtschaftsagentur Wien: bis zu <strong>50 %</strong>, max. 50.000 €, ab 10.000 € Projektkosten. Antrag <strong>vor Projektstart</strong>, Einreichung bis <strong>31.12.2026</strong>.</p>
+        <p style="color:var(--muted)">Wirtschaftsagentur Wien: bis zu <strong>50 %</strong>, max. 50.000 €, ab 10.000 € Projektkosten. Antrag <strong>vor Projektstart</strong>, Einreichung bis <strong><time datetime="2026-12-31">31.12.2026</time></strong>.</p>
         <label for="costRange" style="font-weight:800;margin-top:18px;display:block">Geplante Projektkosten: <span id="costLabel" style="color:var(--red)">20.000 €</span></label>
         <input type="range" id="costRange" min="5000" max="100000" step="1000" value="20000">
         <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
@@ -518,7 +842,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
 
 <section id="partner" class="bg-soft">
   <div class="container rv">
-    <div class="eyebrow">Unsere Partner von</div>
+    <div class="eyebrow">Unsere Partner</div>
     <h2>Starke Referenzen, <em>starkes Netzwerk</em></h2>
     <div class="partners">
       <span class="pill red">ONE CITY ONE APP • CITYAPP.WIEN</span>
@@ -537,19 +861,47 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
 <section id="ueber">
   <div class="container about">
     <div class="rv">
-      <div class="avatar">NA<img src="nizam-akcay.jpg" alt="Nizam Akcay" onerror="this.remove()"></div>
+      <div class="avatar">NA<img src="nizam-akcay.jpg" alt="Porträt von Nizam Akcay" width="600" height="630" loading="lazy" onerror="this.remove()"></div>
       <p class="about-name">Nizam Akcay<span>Marketing • App • KI-Automatisierung</span></p>
     </div>
     <div class="rv">
-      <div class="eyebrow">Über Uns / Über mich</div>
-      <h2>Hallo, ich bin <em>Nizam Akcay.</em></h2>
+      <div class="eyebrow">Über mich</div>
+      <h2>Hallo, ich bin <em>Nizam Akcay</em> – Ihr Marketing- &amp; KI-Partner in Wien.</h2>
       <p class="lead">Ich verbinde Gemeinden, Betriebe und Menschen digital. Mein Fokus: Praktische Lösungen statt Buzzwords – Webseiten, Apps und Kampagnen, die im Alltag funktionieren und Anfragen bringen.</p>
       <ul class="check">
         <li>Persönlicher Ansprechpartner in Wien &amp; ganz Österreich</li>
         <li>Spezialist für Städte-, Gemeinde- und KMU-Marketing</li>
         <li>Erfahrung aus CITYAPP.WIEN-Projekten &amp; Partner-Netzwerk</li>
       </ul>
+      <dl class="facts">
+        <dt>Name</dt><dd>Nizam Akcay</dd>
+        <dt>Standort</dt><dd>Wien, Österreich – Einsatz in ganz Österreich, KI-Projekte auch in Deutschland &amp; der Schweiz</dd>
+        <dt>Leistungen</dt><dd>Webdesign, App-Lösungen, Social Media, Google &amp; SEO, KI-Sichtbarkeit (GEO), KI-Agenten, Voicebots, Prozess-Automatisierung</dd>
+        <dt>Zielgruppen</dt><dd>Städte, Gemeinden, KMU, Handwerk, Handel, Tourismus, Dienstleister</dd>
+        <dt>Partner</dt><dd>CITYAPP.WIEN, digitize.wien (Digitize! GmbH)</dd>
+        <dt>Erstgespräch</dt><dd>30 Minuten online, kostenlos</dd>
+      </dl>
       <a class="btn" href="#kontakt" style="margin-top:26px">Lernen wir uns kennen →</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="bg-soft" aria-labelledby="faq-h">
+  <div class="container">
+    <div class="rv">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2 id="faq-h">Fragen &amp; Antworten zu <em>Marketing, KI &amp; Förderung</em></h2>
+      <p class="lead">Die wichtigsten Antworten auf einen Blick – Preise, Förderung, Voicebot und CITYAPP.WIEN.</p>
+    </div>
+    <div class="faq rv">
+      <details class="faq-item"><summary><h3>Was kostet ein KI-Agent für mein Unternehmen?</h3></summary><p>Die Einrichtung kostet einmalig 3.000 € (50 % bei Auftrag, 50 % nach Abschluss). Eine Erfolgsprämie von 2.000 € fällt nur an, wenn das vereinbarte Ziel innerhalb von sechs Monaten erreicht wird. Dazu kommt das KI-Abo direkt beim Anbieter ab ca. 20 € pro Monat. Weitere Automatisierungen kosten 149 € pro Stunde (125 € für Kunden mit Website-Betreuung). Alle Preise exkl. USt.</p></details>
+      <details class="faq-item"><summary><h3>Was kostet ein Voicebot bzw. KI-Telefonassistent?</h3></summary><p>Der Voicebot kostet 99 € pro Monat inklusive 1.000 Minuten, jede weitere Minute 0,12 €. Die einmalige Einrichtung kostet 299 €, alternativ richten Sie ihn in ca. 15 Minuten selbst ein. Ihre Telefonnummer bleibt per Rufumleitung erhalten.</p></details>
+      <details class="faq-item"><summary><h3>Welche Förderung gibt es für Digitalisierung und KI in Wien?</h3></summary><p>Die Wirtschaftsagentur Wien übernimmt bis zu 50 % der Projektkosten, maximal 50.000 €, ab 10.000 € Projektkosten. Der Antrag muss vor Projektstart gestellt werden, die Einreichfrist endet am 31.12.2026. Im kostenlosen Erstgespräch prüfe ich, ob Ihr Projekt passt.</p></details>
+      <details class="faq-item"><summary><h3>Was ist CITYAPP.WIEN?</h3></summary><p>CITYAPP.WIEN ist eine App für Städte, Gemeinden und deren Gewerbetreibende in ganz Österreich – mit Bürgerservice, News, Veranstaltungen, Müllkalender, Push-Nachrichten sowie Angeboten, Gutscheinen und Jobs lokaler Betriebe. Nizam Akcay ist Partner von CITYAPP.WIEN.</p></details>
+      <details class="faq-item"><summary><h3>Was bedeutet KI-Sichtbarkeit (GEO / AEO)?</h3></summary><p>KI-Sichtbarkeit sorgt dafür, dass ChatGPT, Gemini, Perplexity, Copilot und die Google KI-Übersichten Ihr Unternehmen kennen, richtig beschreiben und empfehlen. Der Check kostet 499 €, die Optimierung 990 € und die laufende KI-Marketing-Betreuung 350 € pro Monat (jeweils zzgl. USt.). Eine Rang-Garantie gibt es nicht, aber eine monatliche Messung mit denselben Fragen.</p></details>
+      <details class="faq-item"><summary><h3>Ist der Voicebot konform mit dem EU AI Act?</h3></summary><p>Ja. Der Voicebot meldet sich als „digitaler Assistent“ und erfüllt damit die Transparenzpflicht nach Art. 50 der KI-Verordnung. Eine Schulung Ihres Teams ist inklusive.</p></details>
+      <details class="faq-item"><summary><h3>Für wen sind die Leistungen gedacht?</h3></summary><p>Für Städte, Gemeinden, Handwerksbetriebe, Händler, Tourismusbetriebe und Dienstleister in Wien und ganz Österreich. KI-Projekte mit digitize.wien gibt es auch in Deutschland und der Schweiz – online und vor Ort.</p></details>
+      <details class="faq-item"><summary><h3>Wie läuft die Zusammenarbeit ab?</h3></summary><p>Sie starten mit einem kostenlosen 30-minütigen Erstgespräch online. Danach erhalten Sie einen klaren Fahrplan mit Festpreisen. Eine neue Webseite ist in rund 14 Tagen online, ein KI-Agent kann an einem Tag eingerichtet werden.</p></details>
     </div>
   </div>
 </section>
@@ -566,12 +918,12 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
         <input required name="name" placeholder="Ihr Name *">
         <input required name="email" type="email" placeholder="E-Mail *">
         <input name="tel" placeholder="Telefon">
-        <select name="topic"><option>Ich interessiere mich für … KI-Automatisierung / KI-Agent</option><option>Gemeinde / Stadt – City-App</option><option>Unternehmen / Gewerbe – Webseite &amp; Marketing</option><option>Voicebot / Telefon-Automatisierung</option><option>Förder-Check Digitalisierung</option><option>Sonstiges</option></select>
+        <select name="topic"><option>KI-Automatisierung / KI-Agent</option><option>Gemeinde / Stadt – City-App</option><option>Unternehmen / Gewerbe – Webseite &amp; Marketing</option><option>Voicebot / Telefon-Automatisierung</option><option>Förder-Check Digitalisierung</option><option>Sonstiges</option></select>
         <textarea name="msg" rows="5" required placeholder="Worum geht es? z.B. KI-Chatbot, Voicebot, Webseite, City-App, Förderung *"></textarea>
         <button class="btn" type="submit">Anfrage senden →</button>
         <small style="color:var(--muted)">Mit dem Absenden stimmen Sie der Kontaktaufnahme zu. Alternativ: <a href="https://n-akcay.chayns.site/" target="_blank" rel="noopener" class="ul">alte Chayns-Seite besuchen</a>.</small>
       </form>
-      <div class="direct rv">
+      <address class="direct rv" style="font-style:normal">
         <span class="tag">DIREKTKONTAKT</span>
         <h3 style="margin-top:12px">Nizam Akcay</h3>
         <p>Online-Marketing • Web • App • Social Media • KI-Automatisierung<br>Wien, Österreich – Partner von <strong>CITYAPP.WIEN</strong> &amp; <strong>digitize.wien</strong></p>
@@ -579,15 +931,16 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:none;bo
         <a class="lnk" href="https://www.digitize.wien/" target="_blank" rel="noopener">🤖 digitize.wien – KI, Voicebots, PIM</a>
         <a class="lnk" href="https://n-akcay.chayns.site/" target="_blank" rel="noopener">🔗 n-akcay.chayns.site</a>
         <a class="btn btn-full" href="mailto:nizam.akcay@gmail.com" style="margin-top:18px">✉️ E-Mail schreiben</a>
-      </div>
+      </address>
     </div>
   </div>
 </section>
+</main>
 
 <footer class="footer">
   <div class="container row">
-    <div><strong style="color:#fff">© 2026 Nizam Akcay</strong> – Alle Rechte vorbehalten.<br><small>Neu-Entwurf auf Basis der Chayns-Seite. Impressum &amp; Datenschutz auf Anfrage.</small></div>
-    <div><a href="#gemeinden">Gemeinden</a> • <a href="#unternehmen">Unternehmen</a> • <a href="#ki">KI</a> • <a href="#kontakt">Kontakt</a></div>
+    <div><strong style="color:#fff">© 2026 Nizam Akcay</strong> – Alle Rechte vorbehalten.<br><small>Online-Marketing, Webdesign, SEO &amp; KI-Automatisierung in Wien. Stand: <time datetime="2026-12-05">Dezember 2026</time>. Impressum &amp; Datenschutz auf Anfrage.</small></div>
+    <div><a href="#gemeinden">Gemeinden</a> • <a href="#unternehmen">Unternehmen</a> • <a href="#ki">KI</a> • <a href="#faq">FAQ</a> • <a href="#kontakt">Kontakt</a></div>
   </div>
 </footer>
 
@@ -614,7 +967,7 @@ document.documentElement.classList.add('js');
     if(!v.checked){h.textContent='⚠️ Nur für Wiener Unternehmen – sprechen Sie mich für Alternativen an.';h.style.color='#e1062c'}
     else if(!s.checked){h.textContent='⚠️ Bereits gestartete Projekte sind nicht förderbar – bitte vor Start einreichen.';h.style.color='#e1062c'}
     else if(c<10000){h.textContent='⚠️ Unter 10.000 € nicht förderbar – Paket bündeln lohnt sich.';h.style.color='#b45309'}
-    else{h.textContent='✓ Sehr gut – voraussichtlich förderbar! Antrag muss vor Projektstart eingereicht sein.';h.style.color='#1d4ed8'}
+    else{h.textContent='✓ Sehr gut – voraussichtlich förderbar! Der Antrag muss vor Projektstart eingereicht werden.';h.style.color='#1d4ed8'}
     if(v.checked&&s.checked&&c>=10000){fund=Math.min(c*0.5,50000)}
     f.textContent=fmt(Math.round(fund));o.textContent=fmt(Math.round(c-fund));p.textContent='= '+Math.round(fund/c*100)+' % der Kosten';
   }
