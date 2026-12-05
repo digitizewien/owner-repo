@@ -1,0 +1,162 @@
+[vc_row full_width="stretch_row" equal_height="yes" content_placement="middle" el_class="pk-sec pk-hero"][vc_column width="7/12"][vc_column_text]
+<p class="pk-eyebrow">Dental Aesthetic 4 You · Wahlärztin in 1090 Wien</p>
+<h1>Kieferorthopädie &amp; Zahnregulierung in Wien-Alsergrund</h1>
+<p class="pk-lead">Zahnspangen für Kinder, Jugendliche und Erwachsene – festsitzend, transparent oder herausnehmbar. Mit IOTN-Diagnostik, transparenten Fixpreisen und persönlicher Beratung durch Dr. med. dent. Svitlana Pokornik.</p>
+<p class="pk-actions"><a class="pk-btn" href="/online-termin/">Erstberatung online buchen</a> <a class="pk-btn pk-btn--ghost" href="tel:+4369913127147">+43 699 13 12 71 47</a></p>
+<ul class="pk-trust">
+<li>Rögergasse 32, 1090 Wien · U4 Friedensbrücke</li>
+<li>Mo &amp; Do 9–18 Uhr</li>
+<li>Deutsch · Russisch · Englisch</li>
+</ul>
+[/vc_column_text][/vc_column][vc_column width="5/12"][vc_single_image image="348" img_size="full" alignment="center" el_class="pk-img pk-img--hero"][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-facts"][vc_column width="7/12"][vc_column_text]
+<p class="pk-eyebrow">Kurz erklärt</p>
+<h2>Zahnregulierung in Wien 9 – das Wichtigste auf einen Blick</h2>
+<p>Die Ordination von <strong>Dr. med. dent. Svitlana Pokornik</strong> in der <strong>Rögergasse 32, 1090 Wien-Alsergrund</strong> ist auf Kieferorthopädie für Kinder, Jugendliche und Erwachsene spezialisiert. Zahnfehlstellungen werden mit festsitzenden, transparenten und herausnehmbaren Zahnspangen sowie Mini-Schrauben behandelt.</p>
+<p>Am Beginn steht die <strong>IOTN-Diagnostik (€ 350)</strong>: Sie stuft den Behandlungsbedarf in Grade von 1 bis 5 ein und entscheidet mit über den Zuschuss der Krankenkasse. Die <strong>kieferorthopädische Hauptbehandlung kostet € 6.800</strong> und ist in drei Jahresraten zahlbar.</p>
+[/vc_column_text][/vc_column][vc_column width="5/12"][vc_column_text el_class="pk-card pk-card--facts"]
+<h3>Fakten</h3>
+<dl class="pk-dl">
+<dt>Fachgebiet</dt><dd>Kieferorthopädie / Zahnregulierung</dd>
+<dt>IOTN-Diagnostik</dt><dd>€ 350</dd>
+<dt>Hauptbehandlung</dt><dd>€ 6.800 in 3 Jahresraten</dd>
+<dt>Kassenzuschuss</dt><dd>ca. € 1.000 – € 4.550, je nach Kasse, Befund und Alter</dd>
+<dt>Ordinationszeiten</dt><dd>Mo &amp; Do 9–18 Uhr, Di, Mi, Fr nach Vereinbarung</dd>
+<dt>Sprachen</dt><dd>Deutsch, Russisch, Englisch</dd>
+</dl>
+[/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-soft"][vc_column][vc_column_text el_class="pk-head"]
+<p class="pk-eyebrow">Für wen?</p>
+<h2>Kieferorthopädie in jedem Alter</h2>
+[/vc_column_text][vc_row_inner equal_height="yes" el_class="pk-grid"][vc_column_inner width="1/3"][vc_column_text el_class="pk-card"]
+<h3>Kinder</h3>
+<p>Frühbehandlung im Wechselgebiss, wenn eine Fehlstellung früh beeinflusst werden kann.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text el_class="pk-card"]
+<h3>Jugendliche</h3>
+<p>Hauptbehandlung zwischen 12 und 18 Jahren – bei IOTN 4–5 mit erhöhtem Kassenzuschuss.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text el_class="pk-card"]
+<h3>Erwachsene</h3>
+<p>Zahnkorrektur in jedem Alter, oft mit transparenten Schienen (Aligner).</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec"][vc_column][vc_column_text el_class="pk-head"]
+<p class="pk-eyebrow">Behandlungen</p>
+<h2>Zahnspangen in Wien-Alsergrund</h2>
+[/vc_column_text][vc_row_inner equal_height="yes" el_class="pk-grid"][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
+<h3>Festsitzende Zahnspange</h3>
+<p>Brackets und Bögen für präzise Zahnbewegungen – für Jugendliche und Erwachsene.</p>
+<p><a class="pk-more" href="/festsitzende-zahnspange/">Festsitzende Zahnspange →</a></p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
+<h3>Transparente Zahnspange</h3>
+<p>Kaum sichtbare Schienen (Aligner), herausnehmbar zum Essen und Putzen.</p>
+<p><a class="pk-more" href="/transparente-zahnspange/">Aligner &amp; Schienen →</a></p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
+<h3>Herausnehmbare Zahnspange</h3>
+<p>Häufig bei Kindern im Wachstum, um die Kieferentwicklung zu lenken.</p>
+<p><a class="pk-more" href="/herausnehmbare-zahnspange/">Herausnehmbare Zahnspange →</a></p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
+<h3>Mini-Schrauben</h3>
+<p>Vorübergehende Verankerung für komplexe Zahnbewegungen.</p>
+<p><a class="pk-more" href="/mini-schrauben/">Mini-Schrauben →</a></p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-dark"][vc_column][vc_column_text el_class="pk-head"]
+<p class="pk-eyebrow">Ablauf</p>
+<h2>So läuft Ihre Zahnregulierung ab</h2>
+[/vc_column_text][vc_row_inner equal_height="yes" el_class="pk-grid"][vc_column_inner width="1/4"][vc_column_text el_class="pk-step"]
+<span class="pk-step__no">01</span>
+<h3>Erstberatung</h3>
+<p>Untersuchung, Fragen klären, erste Einschätzung.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-step"]
+<span class="pk-step__no">02</span>
+<h3>IOTN &amp; Unterlagen</h3>
+<p>Diagnostik, Abdrücke oder Scans, Röntgen und Behandlungsplan.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-step"]
+<span class="pk-step__no">03</span>
+<h3>Behandlung</h3>
+<p>Einsetzen der Zahnspange und regelmäßige Kontrollen.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-step"]
+<span class="pk-step__no">04</span>
+<h3>Stabilisierung</h3>
+<p>Retention, damit das Ergebnis langfristig hält.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec" el_id="preise"][vc_column width="4/12"][vc_column_text]
+<p class="pk-eyebrow">Preise</p>
+<h2>Was kostet eine Zahnspange in Wien?</h2>
+<p>Transparente Fixpreise nach den Honorarrichtlinien der Österreichischen Zahnärztekammer.</p>
+<p class="pk-note">Stand: Dezember 2026</p>
+[/vc_column_text][/vc_column][vc_column width="8/12"][vc_column_text]
+<table class="pk-table">
+<thead><tr><th scope="col">Leistung</th><th scope="col">Preis</th></tr></thead>
+<tbody>
+<tr><td>IOTN-Diagnostik</td><td>€ 350</td></tr>
+<tr><td>Interzeptive Behandlung (Frühbehandlung, frühes Wechselgebiss)</td><td>€ 1.800</td></tr>
+<tr><td>Kieferorthopädische Hauptbehandlung</td><td>€ 6.800<br><small>zahlbar in 3 Jahresraten</small></td></tr>
+<tr><td>Kieferorthopädische Unterlagen inkl. Planung</td><td>€ 400</td></tr>
+<tr><td>Bruch oder Entfernung einer Apparatur</td><td>€ 650</td></tr>
+<tr><td>Technikerkosten für zusätzliche Apparaturen</td><td>ggf. € 450</td></tr>
+<tr><td>Zusätzliche Reparaturen</td><td>keine Verrechnung</td></tr>
+</tbody>
+</table>
+<h3>Zuschüsse der Krankenkasse</h3>
+<ul>
+<li>Allgemein: je nach Kasse ca. <strong>€ 1.000 bis € 3.800</strong>.</li>
+<li>Bei <strong>IOTN 4 oder 5</strong> und Behandlung zwischen dem 12. und 18. Lebensjahr: derzeit ca. <strong>€ 3.600 bis € 4.550</strong>.</li>
+<li>Die Höhe hängt von Art der Fehlstellung und Alter ab. Einfache Fehlstellungen werden künftig unter Umständen nicht mehr erstattet.</li>
+<li>Für Familien mit mehreren Kindern sind individuelle Konditionen möglich.</li>
+</ul>
+[/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" equal_height="yes" content_placement="middle" el_class="pk-sec pk-soft"][vc_column width="7/12"][vc_column_text]
+<p class="pk-eyebrow">Ihre Kieferorthopädin · Wahlärztin</p>
+<h2>Dr. med. dent. Svitlana Pokornik</h2>
+<p>Ästhetische Zahn-, Mund- und Kieferheilkunde und Zahnregulierung in Wien-Alsergrund. Beratung auf Deutsch, Russisch und Englisch.</p>
+<p><a class="pk-more" href="/dr-pokornik/">Mehr über Dr. Pokornik →</a></p>
+[/vc_column_text][/vc_column][vc_column width="5/12"][vc_single_image image="360" img_size="large" alignment="center" el_class="pk-img"][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec"][vc_column][vc_column_text el_class="pk-head"]
+<p class="pk-eyebrow">Digitale Ordination</p>
+<h2>Rund um die Uhr erreichbar – mit Telefon- und Chat-Assistent</h2>
+[/vc_column_text][vc_row_inner equal_height="yes" el_class="pk-grid"][vc_column_inner width="1/3"][vc_column_text el_class="pk-card pk-card--digital"]
+<h3>Telefon-Assistent</h3>
+<p>Nimmt Anrufe rund um die Uhr an, beantwortet häufige Fragen und nimmt Terminwünsche sowie Rückrufbitten auf – auch während Behandlungen.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text el_class="pk-card pk-card--digital"]
+<h3>Chat-Assistent</h3>
+<p>Beantwortet Fragen zu Behandlungen, Preisen, Kassenzuschüssen und Anfahrt sofort – auf Deutsch und Russisch.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text el_class="pk-card pk-card--digital"]
+<h3>Online-Termin &amp; Erinnerung</h3>
+<p>Termine selbst wählen, ohne Warteschleife – mit automatischer Terminerinnerung. So bleibt mehr Zeit für Sie in der Behandlung.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_column_text el_class="pk-note-box"]
+<ul>
+<li><strong>Transparent:</strong> Sie erfahren immer, wenn Sie mit einem KI-Assistenten sprechen.</li>
+<li><strong>Menschlich:</strong> Diagnosen und Behandlungsentscheidungen trifft ausschließlich die Ärztin. Auf Wunsch ruft Sie das Team zurück.</li>
+<li><strong>Datenschutz:</strong> Verarbeitung nach DSGVO – für Fragen und Terminwünsche sind keine Gesundheitsdaten nötig. Details in der <a href="/datenschutz/">Datenschutzerklärung</a>.</li>
+</ul>
+[/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-soft pk-faqsec" el_id="faq"][vc_column width="4/12"][vc_column_text]
+<p class="pk-eyebrow">FAQ</p>
+<h2>Häufige Fragen zur Zahnspange</h2>
+[/vc_column_text][/vc_column][vc_column width="8/12"][vc_toggle title="Ab welchem Alter sollte mein Kind kieferorthopädisch untersucht werden?" el_class="pk-faq"]Eine erste kieferorthopädische Kontrolle ist meist im Volksschulalter sinnvoll, im Wechselgebiss. Bei manchen Fehlstellungen kann eine Frühbehandlung (interzeptive Behandlung) die spätere Hauptbehandlung erleichtern.[/vc_toggle][vc_toggle title="Übernimmt die Krankenkasse die Zahnspange?" el_class="pk-faq"]Die Kassen leisten je nach Kasse Zuschüsse von ca. € 1.000 bis € 3.800. Bei IOTN 4 oder 5 erstatten sie derzeit ca. € 3.600 bis € 4.550, wenn die Behandlung zwischen dem 12. und 18. Lebensjahr erfolgt. Die Höhe hängt von Art der Fehlstellung und Alter ab.[/vc_toggle][vc_toggle title="Was ist der IOTN-Index?" el_class="pk-faq"]Der IOTN (Index of Orthodontic Treatment Need) stuft den Behandlungsbedarf einer Zahnfehlstellung in Grade von 1 bis 5 ein. Er entscheidet in Österreich mit darüber, welchen Zuschuss die Krankenkasse leistet. Die IOTN-Diagnostik kostet in unserer Ordination € 350.[/vc_toggle][vc_toggle title="Was kostet eine kieferorthopädische Behandlung?" el_class="pk-faq"]Die kieferorthopädische Hauptbehandlung kostet € 6.800, zahlbar in drei Jahresraten. Eine Frühbehandlung kostet € 1.800, die IOTN-Diagnostik € 350, kieferorthopädische Unterlagen inkl. Planung € 400. Die Preise richten sich nach den Honorarrichtlinien der Österreichischen Zahnärztekammer.[/vc_toggle][vc_toggle title="Gibt es Zahnspangen auch für Erwachsene?" el_class="pk-faq"]Ja. Zähne lassen sich in jedem Alter bewegen. Für Erwachsene kommen oft transparente Schienen (Aligner) oder festsitzende Zahnspangen in Frage. Welche Variante passt, klären wir nach der Untersuchung.[/vc_toggle][vc_toggle title="Welche Zahnspangen werden angeboten?" el_class="pk-faq"]Festsitzende Zahnspangen, transparente Zahnspangen (Aligner), herausnehmbare Zahnspangen sowie Mini-Schrauben als Verankerung für bestimmte Zahnbewegungen.[/vc_toggle][vc_toggle title="Wo befindet sich die Ordination?" el_class="pk-faq"]In der Rögergasse 32/1–3, 1090 Wien, im 9. Wiener Gemeindebezirk Alsergrund – ca. 3 Gehminuten von der U4-Station Friedensbrücke.[/vc_toggle][vc_toggle title="Wie bekomme ich einen Termin?" el_class="pk-faq"]Online über die Terminbuchung, telefonisch unter +43 699 13 12 71 47 oder per E-Mail an ordination@dr-pokornik.at. Ordinationszeiten: Montag und Donnerstag 9–18 Uhr, Dienstag, Mittwoch und Freitag nach Vereinbarung.[/vc_toggle][vc_toggle title="In welchen Sprachen werde ich beraten?" el_class="pk-faq"]Auf Deutsch, Russisch und Englisch.[/vc_toggle][vc_toggle title="Was bietet die digitale Ordination?" el_class="pk-faq"]Ein Telefon-Assistent und ein Chat-Assistent auf der Website beantworten rund um die Uhr Fragen und nehmen Terminwünsche und Rückrufbitten auf. Termine können Sie online buchen, Terminerinnerungen kommen automatisch. Sie erkennen immer, wenn Sie mit einem KI-Assistenten sprechen, und können jederzeit um einen Rückruf durch das Ordinationsteam bitten.[/vc_toggle][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec"][vc_column][vc_column_text el_class="pk-head"]
+<p class="pk-eyebrow">Leistungsspektrum</p>
+<h2>Weitere zahnärztliche Leistungen</h2>
+<p>Neben der Kieferorthopädie bieten wir moderne Zahnmedizin für die ganze Familie in Wien-Alsergrund.</p>
+[/vc_column_text][vc_column_text el_class="pk-links"]
+<ul class="pk-linkgrid">
+<li><a href="/leistungsspektrum/mundhygiene-und-professionelle-reinigung/"><strong>Mundhygiene &amp; Reinigung</strong><span>Professionelle Zahnreinigung gegen Beläge und Verfärbungen.</span></a></li>
+<li><a href="/leistungsspektrum/weisse-fuellungen/"><strong>Weiße Füllungen</strong><span>Zahnfarbene Füllungen, haltbar und ästhetisch.</span></a></li>
+<li><a href="/leistungsspektrum/endodontie/"><strong>Wurzelbehandlung</strong><span>Entzündete Zähne schonend erhalten.</span></a></li>
+<li><a href="/leistungsspektrum/parodontalbehandlung/"><strong>Parodontalbehandlung</strong><span>Behandlung von Zahnfleischentzündung und Parodontitis.</span></a></li>
+<li><a href="/leistungsspektrum/kinderzahnheilkunde/"><strong>Kinderzahnheilkunde</strong><span>Einfühlsame Betreuung für die Kleinsten.</span></a></li>
+<li><a href="/leistungsspektrum/implantate/"><strong>Implantate</strong><span>Fester Ersatz für fehlende Zähne.</span></a></li>
+<li><a href="/leistungsspektrum/kronen/"><strong>Kronen &amp; Brücken</strong><span>Hochwertiger Zahnersatz für geschädigte Zähne.</span></a></li>
+<li><a href="/leistungsspektrum/veneers/"><strong>Veneers</strong><span>Hauchdünne Keramikschalen für ein harmonisches Lächeln.</span></a></li>
+</ul>
+<p class="pk-center"><a class="pk-more" href="/leistungsspektrum/">Alle Leistungen ansehen →</a></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-cta" el_id="kontakt"][vc_column width="7/12"][vc_column_text]
+<p class="pk-eyebrow">Kontakt &amp; Anfahrt</p>
+<h2>Ordination in 1090 Wien-Alsergrund</h2>
+<address>
+<strong>Dr. med. dent. Svitlana Pokornik</strong><br>
+Rögergasse 32/1–3, 1090 Wien<br>
+Telefon: <a href="tel:+4369913127147">+43 699 13 12 71 47</a><br>
+E-Mail: <a href="mailto:ordination@dr-pokornik.at">ordination@dr-pokornik.at</a>
+</address>
+<p><strong>Öffentlich:</strong> U4 Friedensbrücke (ca. 3 Gehminuten) · Straßenbahn D, 5 und 33 bis Franz-Josefs-Bahnhof</p>
+<p><a class="pk-more" href="https://www.google.com/maps/dir/?api=1&amp;destination=R%C3%B6gergasse+32%2C+1090+Wien" target="_blank" rel="noopener">Route in Google Maps →</a></p>
+[/vc_column_text][/vc_column][vc_column width="5/12"][vc_column_text el_class="pk-card pk-card--cta"]
+<h3>Ordinationszeiten</h3>
+<dl class="pk-dl">
+<dt>Montag</dt><dd>09:00 – 18:00</dd>
+<dt>Donnerstag</dt><dd>09:00 – 18:00</dd>
+<dt>Di, Mi, Fr</dt><dd>nach Vereinbarung</dd>
+</dl>
+<p><a class="pk-btn pk-btn--block" href="/online-termin/">Termin online buchen</a></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row el_class="pk-schema-row"][vc_column][vc_raw_html]{{SCHEMA_B64}}[/vc_raw_html][/vc_column][/vc_row]
