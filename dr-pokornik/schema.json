@@ -1,0 +1,201 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dentist",
+      "@id": "https://dr-pokornik.at/#ordination",
+      "name": "Dr. med. dent. Svitlana Pokornik – Kieferorthopädie & Zahnregulierung Wien",
+      "alternateName": "Dental Aesthetic 4 You",
+      "url": "https://dr-pokornik.at/",
+      "telephone": "+43 699 13127147",
+      "email": "ordination@dr-pokornik.at",
+      "priceRange": "€€",
+      "currenciesAccepted": "EUR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rögergasse 32/1–3",
+        "postalCode": "1090",
+        "addressLocality": "Wien",
+        "addressRegion": "Wien",
+        "addressCountry": "AT"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Wien-Alsergrund (9. Bezirk)"
+        },
+        {
+          "@type": "City",
+          "name": "Wien"
+        }
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=R%C3%B6gergasse+32%2C+1090+Wien",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Thursday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "availableLanguage": [
+        "de",
+        "ru",
+        "en"
+      ],
+      "knowsAbout": [
+        "Kieferorthopädie",
+        "Zahnregulierung",
+        "Festsitzende Zahnspange",
+        "Transparente Zahnspange (Aligner)",
+        "Herausnehmbare Zahnspange",
+        "Mini-Schrauben",
+        "IOTN-Diagnostik"
+      ],
+      "employee": {
+        "@id": "https://dr-pokornik.at/#dr-pokornik"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Kieferorthopädie – Preise",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "IOTN-Diagnostik",
+            "price": "350",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Interzeptive Behandlung (Frühbehandlung)",
+            "price": "1800",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Kieferorthopädische Hauptbehandlung (3 Jahresraten)",
+            "price": "6800",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Kieferorthopädische Unterlagen inkl. Planung",
+            "price": "400",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "name": "Bruch oder Entfernung einer Apparatur",
+            "price": "650",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dr-pokornik.at/#dr-pokornik",
+      "name": "Svitlana Pokornik",
+      "honorificPrefix": "Dr. med. dent.",
+      "jobTitle": "Zahnärztin, Kieferorthopädie",
+      "worksFor": {
+        "@id": "https://dr-pokornik.at/#ordination"
+      },
+      "knowsLanguage": [
+        "de",
+        "ru",
+        "en"
+      ],
+      "url": "https://dr-pokornik.at/dr-pokornik/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dr-pokornik.at/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ab welchem Alter sollte mein Kind kieferorthopädisch untersucht werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine erste kieferorthopädische Kontrolle ist meist im Volksschulalter sinnvoll, im Wechselgebiss. Bei manchen Fehlstellungen kann eine Frühbehandlung (interzeptive Behandlung) die spätere Hauptbehandlung erleichtern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Übernimmt die Krankenkasse die Zahnspange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Kassen leisten je nach Kasse Zuschüsse von ca. € 1.000 bis € 3.800. Bei IOTN 4 oder 5 erstatten sie derzeit ca. € 3.600 bis € 4.550, wenn die Behandlung zwischen dem 12. und 18. Lebensjahr erfolgt. Die Höhe hängt von Art der Fehlstellung und Alter ab."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der IOTN-Index?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der IOTN (Index of Orthodontic Treatment Need) stuft den Behandlungsbedarf einer Zahnfehlstellung in Grade von 1 bis 5 ein. Er entscheidet in Österreich mit darüber, welchen Zuschuss die Krankenkasse leistet. Die IOTN-Diagnostik kostet in unserer Ordination € 350."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was kostet eine kieferorthopädische Behandlung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die kieferorthopädische Hauptbehandlung kostet € 6.800, zahlbar in drei Jahresraten. Eine Frühbehandlung kostet € 1.800, die IOTN-Diagnostik € 350, kieferorthopädische Unterlagen inkl. Planung € 400. Die Preise richten sich nach den Honorarrichtlinien der Österreichischen Zahnärztekammer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es Zahnspangen auch für Erwachsene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Zähne lassen sich in jedem Alter bewegen. Für Erwachsene kommen oft transparente Schienen (Aligner) oder festsitzende Zahnspangen in Frage. Welche Variante passt, klären wir nach der Untersuchung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Zahnspangen werden angeboten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Festsitzende Zahnspangen, transparente Zahnspangen (Aligner), herausnehmbare Zahnspangen sowie Mini-Schrauben als Verankerung für bestimmte Zahnbewegungen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo befindet sich die Ordination?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Rögergasse 32/1–3, 1090 Wien, im 9. Wiener Gemeindebezirk Alsergrund – ca. 3 Gehminuten von der U4-Station Friedensbrücke."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie bekomme ich einen Termin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online über die Terminbuchung, telefonisch unter +43 699 13 12 71 47 oder per E-Mail an ordination@dr-pokornik.at. Ordinationszeiten: Montag und Donnerstag 9–18 Uhr, Dienstag, Mittwoch und Freitag nach Vereinbarung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In welchen Sprachen werde ich beraten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Auf Deutsch, Russisch und Englisch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bietet die digitale Ordination?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Telefon-Assistent und ein Chat-Assistent auf der Website beantworten rund um die Uhr Fragen und nehmen Terminwünsche und Rückrufbitten auf. Termine können Sie online buchen, Terminerinnerungen kommen automatisch. Sie erkennen immer, wenn Sie mit einem KI-Assistenten sprechen, und können jederzeit um einen Rückruf durch das Ordinationsteam bitten."
+          }
+        }
+      ]
+    }
+  ]
+}

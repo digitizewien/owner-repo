@@ -1,0 +1,129 @@
+/* ==========================================================
+   Dr. Pokornik – Startseite
+   Einfügen unter: Design → Customizer → Zusätzliches CSS
+   (oder WPBakery → Seiteneinstellungen → Custom CSS)
+   ========================================================== */
+
+:root {
+  --pk-accent: #ad0045;
+  --pk-accent-dark: #8a0037;
+  --pk-rose: #fbf0f5;
+  --pk-soft: #f7dbe8;
+  --pk-text: #1a1418;
+  --pk-muted: #5e5458;
+  --pk-line: #f0dde6;
+  --pk-dark: #1a1418;
+  --pk-max: 1200px;   /* EINE Inhaltsbreite für alle Sektionen */
+  --pk-gutter: 24px;
+}
+
+body { overflow-x: clip; }
+
+/* ---------- Einheitliche Breite ----------
+   Jede Sektion ist "stretch_row" (Hintergrund volle Breite).
+   Der Inhalt wird hier überall auf dieselbe Breite gesetzt –
+   unabhängig von Theme-Container oder alten Custom-Margins. */
+.vc_row.pk-sec {
+  margin-left: 0;
+  margin-right: 0;
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+  padding-left: max(var(--pk-gutter), calc((100vw - var(--pk-max)) / 2)) !important;
+  padding-right: max(var(--pk-gutter), calc((100vw - var(--pk-max)) / 2)) !important;
+  color: var(--pk-text);
+  box-sizing: border-box;
+}
+.vc_row.pk-sec + .vc_row.pk-sec { margin-top: 0; }
+.pk-sec .wpb_content_element { margin-bottom: 0; }
+.pk-sec .vc_row_inner { margin-top: 32px; }
+
+/* Hintergründe abwechselnd */
+.pk-hero  { background: linear-gradient(180deg, var(--pk-rose) 0%, #fff 100%); }
+.pk-soft  { background: var(--pk-rose); }
+.pk-dark  { background: var(--pk-dark); color: #fff !important; }
+.pk-dark h2, .pk-dark h3 { color: #fff; }
+.pk-cta   { background: var(--pk-soft); }
+
+/* ---------- Typografie ---------- */
+.pk-sec h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0 0 16px; }
+.pk-sec h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.2; margin: 0 0 12px; }
+.pk-sec h3 { font-size: 1.12rem; line-height: 1.35; margin: 0 0 8px; }
+.pk-sec p  { line-height: 1.65; }
+.pk-eyebrow {
+  margin: 0 0 10px !important; color: var(--pk-accent);
+  font-weight: 700; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase;
+}
+.pk-dark .pk-eyebrow { color: #f3a7c6; }
+.pk-lead { font-size: 1.12rem; color: var(--pk-muted); max-width: 40em; }
+.pk-head { text-align: center; max-width: 720px; margin: 0 auto; }
+.pk-center { text-align: center; }
+.pk-note { color: var(--pk-muted); font-size: .9rem; }
+
+/* ---------- Buttons ---------- */
+.pk-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+.pk-btn {
+  display: inline-block; padding: 14px 28px; border-radius: 999px;
+  background: var(--pk-accent); color: #fff !important; font-weight: 700;
+  text-decoration: none !important; border: 2px solid var(--pk-accent);
+  transition: background .2s, color .2s;
+}
+.pk-btn:hover { background: var(--pk-accent-dark); border-color: var(--pk-accent-dark); }
+.pk-btn--ghost { background: transparent; color: var(--pk-accent) !important; }
+.pk-btn--ghost:hover { background: var(--pk-accent); color: #fff !important; }
+.pk-btn--block { display: block; text-align: center; }
+.pk-more { color: var(--pk-accent); font-weight: 600; text-decoration: none; }
+.pk-more:hover { text-decoration: underline; }
+
+.pk-trust { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; color: var(--pk-muted); font-size: .92rem; }
+.pk-trust li::before { content: "✓ "; color: var(--pk-accent); font-weight: 700; }
+
+/* ---------- Karten / Grid ---------- */
+.pk-grid .vc_column-inner { height: 100%; }
+.pk-grid .wpb_wrapper { height: 100%; }
+.pk-card, .pk-step {
+  height: 100%; background: #fff; border: 1px solid var(--pk-line); border-radius: 14px;
+  padding: 24px 22px; box-sizing: border-box;
+}
+.pk-card p:last-child, .pk-step p:last-child { margin-bottom: 0; }
+.pk-soft .pk-card { border-color: #fff; }
+.pk-step { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.15); }
+.pk-step__no { display: block; font-size: 2rem; font-weight: 800; color: #f3a7c6; margin-bottom: 8px; }
+.pk-card--facts, .pk-card--cta { box-shadow: 0 12px 30px rgba(173,0,69,.08); }
+
+.pk-dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin: 0; }
+.pk-dl dt { font-weight: 700; }
+.pk-dl dd { margin: 0; color: var(--pk-muted); }
+
+.pk-note-box { margin-top: 32px !important; padding: 20px 24px; border-left: 4px solid var(--pk-accent); background: var(--pk-rose); border-radius: 8px; }
+.pk-note-box ul { margin: 0; padding-left: 1.1em; }
+
+/* ---------- Preise ---------- */
+.pk-table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+.pk-table th, .pk-table td { padding: 12px 8px; border-bottom: 1px solid var(--pk-line); text-align: left; vertical-align: top; }
+.pk-table td:last-child, .pk-table th:last-child { text-align: right; white-space: nowrap; font-weight: 700; }
+
+/* ---------- Weitere Leistungen ---------- */
+.pk-linkgrid { list-style: none; margin: 32px 0 24px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.pk-linkgrid a {
+  display: flex; flex-direction: column; gap: 6px; height: 100%; box-sizing: border-box;
+  padding: 20px; border: 1px solid var(--pk-line); border-radius: 14px;
+  color: inherit; text-decoration: none; transition: transform .2s, border-color .2s;
+}
+.pk-linkgrid a:hover { transform: translateY(-3px); border-color: var(--pk-accent); }
+.pk-linkgrid span { color: var(--pk-muted); font-size: .92rem; }
+
+/* ---------- Bilder ---------- */
+.pk-img img { border-radius: 18px; width: 100%; height: auto; }
+
+address { font-style: normal; line-height: 1.8; margin-bottom: 16px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .pk-linkgrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .vc_row.pk-sec { padding-top: 56px !important; padding-bottom: 56px !important; }
+  .pk-grid .wpb_column { margin-bottom: 16px; }
+  .pk-img--hero { margin-top: 32px; }
+  .pk-linkgrid { grid-template-columns: 1fr; }
+}
