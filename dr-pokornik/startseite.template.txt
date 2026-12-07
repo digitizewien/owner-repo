@@ -2,7 +2,7 @@
 <p class="pk-eyebrow">Dental Aesthetic 4 You · Wahlärztin in 1090 Wien</p>
 <h1>Kieferorthopädie &amp; Zahnregulierung in Wien-Alsergrund</h1>
 <p class="pk-lead">Zahnspangen für Kinder, Jugendliche und Erwachsene – festsitzend, transparent oder herausnehmbar. Mit IOTN-Diagnostik, transparenten Fixpreisen und persönlicher Beratung durch Dr. med. dent. Svitlana Pokornik.</p>
-<p class="pk-actions"><a class="pk-btn" href="/online-termin/">Erstberatung online buchen</a> <a class="pk-btn pk-btn--ghost" href="tel:+4369913127147">+43 699 13 12 71 47</a></p>
+<p class="pk-actions"><a class="pk-btn" href="https://termine.softdent.at/ordination?lang=de" target="_blank" rel="noopener">Erstberatung online buchen</a> <a class="pk-btn pk-btn--ghost" href="tel:+4369913127147">+43 699 13 12 71 47</a></p>
 <ul class="pk-trust">
 <li>Rögergasse 32, 1090 Wien · U4 Friedensbrücke</li>
 <li>Mo &amp; Do 9–18 Uhr</li>
@@ -24,6 +24,9 @@
 <dt>Sprachen</dt><dd>Deutsch, Russisch, Englisch</dd>
 </dl>
 [/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-soft"][vc_column][vc_column_text el_class="pk-head"]
+<p class="pk-eyebrow">Einblick</p>
+<h2>Herzlich willkommen in unserer Ordination</h2>
+[/vc_column_text][vc_column_text el_class="pk-video"][video mp4="https://www.dr-pokornik.at/images/Highlight.mp4" poster="https://i0.wp.com/wienapp.at/wp/wp-content/uploads/2026/11/ordination-svitla2.jpg" preload="none" width="1280" height="720"][/video][/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec"][vc_column][vc_column_text el_class="pk-head"]
 <p class="pk-eyebrow">Für wen?</p>
 <h2>Kieferorthopädie in jedem Alter</h2>
 [/vc_column_text][vc_row_inner equal_height="yes" el_class="pk-grid"][vc_column_inner width="1/3"][vc_column_text el_class="pk-card"]
@@ -35,25 +38,25 @@
 [/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text el_class="pk-card"]
 <h3>Erwachsene</h3>
 <p>Zahnkorrektur in jedem Alter, oft mit transparenten Schienen (Aligner).</p>
-[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec"][vc_column][vc_column_text el_class="pk-head"]
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-soft"][vc_column][vc_column_text el_class="pk-head"]
 <p class="pk-eyebrow">Behandlungen</p>
 <h2>Zahnspangen in Wien-Alsergrund</h2>
 [/vc_column_text][vc_row_inner equal_height="yes" el_class="pk-grid"][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
 <h3>Festsitzende Zahnspange</h3>
 <p>Brackets und Bögen für präzise Zahnbewegungen – für Jugendliche und Erwachsene.</p>
-<p><a class="pk-more" href="/festsitzende-zahnspange/">Festsitzende Zahnspange →</a></p>
+<p><a class="pk-more" href="https://wienapp.at/wp/leistungsspektrum/zahnspangen-festsitzend/">Festsitzende Zahnspange →</a></p>
 [/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
 <h3>Transparente Zahnspange</h3>
 <p>Kaum sichtbare Schienen (Aligner), herausnehmbar zum Essen und Putzen.</p>
-<p><a class="pk-more" href="/transparente-zahnspange/">Aligner &amp; Schienen →</a></p>
+<p><a class="pk-more" href="https://wienapp.at/wp/leistungsspektrum/zahnspangen-transparent/">Aligner &amp; Schienen →</a></p>
 [/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
 <h3>Herausnehmbare Zahnspange</h3>
 <p>Häufig bei Kindern im Wachstum, um die Kieferentwicklung zu lenken.</p>
-<p><a class="pk-more" href="/herausnehmbare-zahnspange/">Herausnehmbare Zahnspange →</a></p>
+<p><a class="pk-more" href="https://wienapp.at/wp/leistungsspektrum/zahnspangen-herausnehmbar/">Herausnehmbare Zahnspange →</a></p>
 [/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_column_text el_class="pk-card"]
 <h3>Mini-Schrauben</h3>
 <p>Vorübergehende Verankerung für komplexe Zahnbewegungen.</p>
-<p><a class="pk-more" href="/mini-schrauben/">Mini-Schrauben →</a></p>
+<p><a class="pk-more" href="https://wienapp.at/wp/leistungsspektrum/mini-schrauben/">Mini-Schrauben →</a></p>
 [/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-dark"][vc_column][vc_column_text el_class="pk-head"]
 <p class="pk-eyebrow">Ablauf</p>
 <h2>So läuft Ihre Zahnregulierung ab</h2>
@@ -102,7 +105,7 @@
 <p class="pk-eyebrow">Ihre Kieferorthopädin · Wahlärztin</p>
 <h2>Dr. med. dent. Svitlana Pokornik</h2>
 <p>Ästhetische Zahn-, Mund- und Kieferheilkunde und Zahnregulierung in Wien-Alsergrund. Beratung auf Deutsch, Russisch und Englisch.</p>
-<p><a class="pk-more" href="/dr-pokornik/">Mehr über Dr. Pokornik →</a></p>
+<p><a class="pk-more" href="https://wienapp.at/wp/dr-svitlana-pokornik-2/">Mehr über Dr. Pokornik →</a></p>
 [/vc_column_text][/vc_column][vc_column width="5/12"][vc_single_image image="360" img_size="large" alignment="center" el_class="pk-img"][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec"][vc_column][vc_column_text el_class="pk-head"]
 <p class="pk-eyebrow">Digitale Ordination</p>
 <h2>Rund um die Uhr erreichbar – mit Telefon- und Chat-Assistent</h2>
@@ -119,7 +122,7 @@
 <ul>
 <li><strong>Transparent:</strong> Sie erfahren immer, wenn Sie mit einem KI-Assistenten sprechen.</li>
 <li><strong>Menschlich:</strong> Diagnosen und Behandlungsentscheidungen trifft ausschließlich die Ärztin. Auf Wunsch ruft Sie das Team zurück.</li>
-<li><strong>Datenschutz:</strong> Verarbeitung nach DSGVO – für Fragen und Terminwünsche sind keine Gesundheitsdaten nötig. Details in der <a href="/datenschutz/">Datenschutzerklärung</a>.</li>
+<li><strong>Datenschutz:</strong> Verarbeitung nach DSGVO – für Fragen und Terminwünsche sind keine Gesundheitsdaten nötig. Details in der <a href="https://wienapp.at/wp/datenschutz/">Datenschutzerklärung</a>.</li>
 </ul>
 [/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-soft pk-faqsec" el_id="faq"][vc_column width="4/12"][vc_column_text]
 <p class="pk-eyebrow">FAQ</p>
@@ -130,16 +133,16 @@
 <p>Neben der Kieferorthopädie bieten wir moderne Zahnmedizin für die ganze Familie in Wien-Alsergrund.</p>
 [/vc_column_text][vc_column_text el_class="pk-links"]
 <ul class="pk-linkgrid">
-<li><a href="/leistungsspektrum/mundhygiene-und-professionelle-reinigung/"><strong>Mundhygiene &amp; Reinigung</strong><span>Professionelle Zahnreinigung gegen Beläge und Verfärbungen.</span></a></li>
-<li><a href="/leistungsspektrum/weisse-fuellungen/"><strong>Weiße Füllungen</strong><span>Zahnfarbene Füllungen, haltbar und ästhetisch.</span></a></li>
-<li><a href="/leistungsspektrum/endodontie/"><strong>Wurzelbehandlung</strong><span>Entzündete Zähne schonend erhalten.</span></a></li>
-<li><a href="/leistungsspektrum/parodontalbehandlung/"><strong>Parodontalbehandlung</strong><span>Behandlung von Zahnfleischentzündung und Parodontitis.</span></a></li>
-<li><a href="/leistungsspektrum/kinderzahnheilkunde/"><strong>Kinderzahnheilkunde</strong><span>Einfühlsame Betreuung für die Kleinsten.</span></a></li>
-<li><a href="/leistungsspektrum/implantate/"><strong>Implantate</strong><span>Fester Ersatz für fehlende Zähne.</span></a></li>
-<li><a href="/leistungsspektrum/kronen/"><strong>Kronen &amp; Brücken</strong><span>Hochwertiger Zahnersatz für geschädigte Zähne.</span></a></li>
-<li><a href="/leistungsspektrum/veneers/"><strong>Veneers</strong><span>Hauchdünne Keramikschalen für ein harmonisches Lächeln.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/mundhygiene-und-professionelle-reinigung/"><strong>Mundhygiene &amp; Reinigung</strong><span>Professionelle Zahnreinigung gegen Beläge und Verfärbungen.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/weisse-fuellungen/"><strong>Weiße Füllungen</strong><span>Zahnfarbene Füllungen, haltbar und ästhetisch.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/endodontie/"><strong>Wurzelbehandlung</strong><span>Entzündete Zähne schonend erhalten.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/parodontalbehandlung/"><strong>Parodontalbehandlung</strong><span>Behandlung von Zahnfleischentzündung und Parodontitis.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/kinderzahnheilkunde/"><strong>Kinderzahnheilkunde</strong><span>Einfühlsame Betreuung für die Kleinsten.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/implantate/"><strong>Implantate</strong><span>Fester Ersatz für fehlende Zähne.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/kronen/"><strong>Kronen &amp; Brücken</strong><span>Hochwertiger Zahnersatz für geschädigte Zähne.</span></a></li>
+<li><a href="https://wienapp.at/wp/leistungsspektrum/veneers/"><strong>Veneers</strong><span>Hauchdünne Keramikschalen für ein harmonisches Lächeln.</span></a></li>
 </ul>
-<p class="pk-center"><a class="pk-more" href="/leistungsspektrum/">Alle Leistungen ansehen →</a></p>
+<p class="pk-center"><a class="pk-more" href="https://wienapp.at/wp/leistungsspektrum/">Alle Leistungen ansehen →</a></p>
 [/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="pk-sec pk-cta" el_id="kontakt"][vc_column width="7/12"][vc_column_text]
 <p class="pk-eyebrow">Kontakt &amp; Anfahrt</p>
 <h2>Ordination in 1090 Wien-Alsergrund</h2>
@@ -158,5 +161,5 @@ E-Mail: <a href="mailto:ordination@dr-pokornik.at">ordination@dr-pokornik.at</a>
 <dt>Donnerstag</dt><dd>09:00 – 18:00</dd>
 <dt>Di, Mi, Fr</dt><dd>nach Vereinbarung</dd>
 </dl>
-<p><a class="pk-btn pk-btn--block" href="/online-termin/">Termin online buchen</a></p>
+<p><a class="pk-btn pk-btn--block" href="https://termine.softdent.at/ordination?lang=de" target="_blank" rel="noopener">Termin online buchen</a></p>
 [/vc_column_text][/vc_column][/vc_row][vc_row el_class="pk-schema-row"][vc_column][vc_raw_html]{{SCHEMA_B64}}[/vc_raw_html][/vc_column][/vc_row]

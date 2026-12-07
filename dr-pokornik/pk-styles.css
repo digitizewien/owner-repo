@@ -127,3 +127,25 @@ address { font-style: normal; line-height: 1.8; margin-bottom: 16px; }
   .pk-img--hero { margin-top: 32px; }
   .pk-linkgrid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Korrekturen nach Live-Check ---------- */
+/* Das bestehende Custom-CSS ("Inhaltsbreite reduzieren") gibt ALLEN .vc_row ohne data-vc-full-width
+   max-width 1140px + 24px Padding – auch den inneren Reihen. Hier zurücksetzen: */
+.pk-sec .vc_row.vc_inner {
+  max-width: none !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: -15px !important;
+  margin-right: -15px !important;
+}
+.pk-sec .wpb_text_column p { max-width: none; }          /* 75ch-Regel zentriert sonst nicht */
+.pk-head p { margin-left: auto; margin-right: auto; max-width: 60ch; }
+.pk-sec h3 { overflow-wrap: normal; }                    /* statt "anywhere" */
+
+/* Video: feste 1920px-Breite aus dem Shortcode neutralisieren, mobil mittig */
+.pk-video { max-width: 960px; margin: 0 auto; }
+.pk-video .wp-video, .pk-video .mejs-container, .pk-video video {
+  width: 100% !important; max-width: 100% !important; height: auto !important;
+  position: static !important; left: auto !important; transform: none !important; margin: 0 !important;
+}
+.pk-video .mejs-container { aspect-ratio: 16 / 9; }
